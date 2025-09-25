@@ -1,0 +1,8 @@
+{
+	"files.associations": {
+		"tpp": "c++",
+		"module.h": "c",
+		"sched.h": "c",
+		"time.h": "c"
+	}
+}
